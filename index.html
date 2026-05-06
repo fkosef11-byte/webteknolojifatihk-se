@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkında | Fatih</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Bu sayfaya özel küçük dokunuşlar (Harici CSS'e de eklenebilir) */
+        .hover-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .hover-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+            }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Fatih'in Portfolyosu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Hakkında</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ozgecmis.html">Özgeçmiş</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sehrim.html">Şehrim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="takim.html">Takımımız</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ilgi-alanlari.html">İlgi Alanlarım</a></li>
+                    <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2" href="login.php">Giriş Yap</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                    <div class="card-body p-4 p-md-5">
+
+                        <div class="text-center mb-5">
+                            <h1 class="display-3 fw-bolder text-dark mb-3">Merhaba, Ben <span class="text-primary">Fatih!</span></h1>
+                            <p class="lead text-muted fs-4">Web Geliştirici Adayı & Bilgisayar Mühendisliği Öğrencisi</p>
+                        </div>
+
+                        <div class="bg-light p-4 p-md-5 rounded-4 mb-5 border-start border-primary border-5 shadow-sm">
+                            <p class="fs-5 mb-0 text-dark" style="text-align: justify; line-height: 1.8;">
+                                <i class="bi bi-quote fs-1 text-primary opacity-50 me-2"></i>
+                                2007 yılında İstanbul'un Bağcılar ilçesinde dünyaya geldim. Eğitim hayatıma Şükrü Savaşeri İlkokulu'nda başladım, ardından Mahir İz Ortaokulu'ndan mezun oldum. Lise eğitimimi ise 2024 yılında Bahçelievler Anadolu Lisesi'nde tamamladım. Şu anda Sakarya Üniversitesi'nde Bilgisayar Mühendisliği bölümü 1. sınıf öğrencisi olarak eğitimime heyecanla devam etmekteyim.
+                            </p>
+                        </div>
+
+                        <h3 class="fw-bold mb-4 text-center"><i class="bi bi-star-fill text-warning me-2"></i>İlgi Alanlarım & Tutkularım</h3>
+                        <div class="row g-4 mb-5">
+
+                            <div class="col-md-4">
+                                <div class="p-4 border border-2 rounded-4 text-center h-100 bg-white hover-card">
+                                    <i class="bi bi-shield-fill text-dark display-4 mb-3 d-block"></i>
+                                    <h4 class="h5 fw-bold">Beşiktaş Sevdam</h4>
+                                    <p class="text-muted small mb-0">Siyah-beyaz renklere gönül vermiş bir taraftar olarak takımımı büyük bir tutkuyla destekliyorum.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="p-4 border border-2 rounded-4 text-center h-100 bg-white hover-card">
+                                    <i class="bi bi-cup-hot-fill text-danger display-4 mb-3 d-block"></i>
+                                    <h4 class="h5 fw-bold">Gastronomi</h4>
+                                    <p class="text-muted small mb-0">Aslen Gaziantepli olmanın gururuyla, zengin mutfak kültürümüzü yaşatmayı ve yeni lezzetler keşfetmeyi seviyorum.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="p-4 border border-2 rounded-4 text-center h-100 bg-white hover-card">
+                                    <i class="bi bi-laptop text-primary display-4 mb-3 d-block"></i>
+                                    <h4 class="h5 fw-bold">Teknoloji & Yazılım</h4>
+                                    <p class="text-muted small mb-0">Web teknolojilerini yakından takip ediyor, modern ve yenilikçi projeler geliştirmekten büyük keyif alıyorum.</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 border-top pt-5">
+                            <a href="ozgecmis.html" class="btn btn-primary btn-lg px-4 rounded-pill shadow-sm">
+                                <i class="bi bi-person-lines-fill me-2"></i>Özgeçmişimi Gör
+                            </a>
+                            <a href="takim.html" class="btn btn-dark btn-lg px-4 rounded-pill shadow-sm">
+                                <i class="bi bi-suit-spade-fill me-2"></i>Takımımız
+                            </a>
+                            <a href="https://github.com" target="_blank" class="btn btn-outline-secondary btn-lg px-4 rounded-pill shadow-sm">
+                                <i class="bi bi-github me-2"></i>GitHub Profilim
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
