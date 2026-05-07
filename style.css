@@ -1,0 +1,27 @@
+﻿/* Genel Ayarlar */
+body {
+    background-color: #f4f6f9; /* Hafif gri, şık bir arka plan */
+}
+
+/* Navbar (Menü) Alt Boşluğu */
+.navbar {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Kartların üzerine gelince hafifçe havaya kalkma efekti */
+.card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+    }
+
+/* Resim Slider'ı için (Şehrim sayfası için şimdiden hazırlık) */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
